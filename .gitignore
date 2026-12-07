@@ -1,0 +1,16 @@
+# Compiled binaries
+*.exe
+*.bin
+*.out
+*.o
+*.obj
+
+# Competitive Programming Helper & IDE
+.cph/
+.vscode/
+
+# Misc / temporary files
+obs.html
+*.tmp
+.DS_Store
+Thumbs.db
